@@ -3,8 +3,6 @@ Fridump is an open source memory dumping tool, primarily aimed to penetration te
 
 This project is based on the following project: [https://https://github.com/rootbsd/fridump3](https://github.com/Nightbringer21/fridump) and I fixed suuport for newer Frida Versions
 
-FYI: I will destroy this repo is the Fridump author will integrate the pending PR concerning Python3 support.
-
 Usage
 ---
 
